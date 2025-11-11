@@ -30,7 +30,7 @@ public class Main {
 
         //While = derisa
         //piken e start duhet ta deklaroj jashte loop
-        //while(kushin){llogjiken + hapin }
+        //while(kushtin){llogjiken + hapin }
 //        int i=0;
 //        while(i<5){
 //            System.out.println(i);
